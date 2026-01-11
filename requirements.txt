@@ -1,0 +1,8 @@
+loguru
+pymongo
+redis
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+git+https://github.com/celery/celery@v5.5.0rc3
